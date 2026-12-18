@@ -13,10 +13,12 @@ int main(void) {
     } else {
         printf("Division : Division par zero impossible\n");
     }
+    printf("Puissance : %d ^ %d = %d\n", x, y, puissance(x, y));
     printf("\n--- Test avec nouvelles valeurs ---\n");
     x = 15;
     y = 3;
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
+    printf("Puissance : %d ^ %d = %d\n", x, y, puissance(x, y));
     return 0;
 }
